@@ -2,18 +2,18 @@
   "ticker": "PL",
   "company": "Planet Labs PBC",
   "version": "v2 \u2014 ARIMA + Ridge + walk-forward validation",
-  "current_price": 11.4,
-  "run_date": "2026-11-23 17:02:08 UTC",
-  "training_days": 1403,
+  "current_price": 11.92,
+  "run_date": "2026-11-30 18:00:13 UTC",
+  "training_days": 1407,
   "v1_baseline": {
     "note": "Kept for comparison \u2014 no out-of-sample validation",
     "linear_regression": {
-      "r2_train": 0.2334,
-      "mae_train": 5.88
+      "r2_train": 0.2326,
+      "mae_train": 5.87
     },
     "polynomial_deg3": {
-      "r2_train": 0.6396,
-      "mae_train": 3.07
+      "r2_train": 0.6267,
+      "mae_train": 3.14
     }
   },
   "v2_models": {
@@ -23,23 +23,23 @@
         1,
         2
       ],
-      "aic": 3121.91,
+      "aic": 3128.41,
       "walk_forward": {
         "test_days": 30,
-        "mae": 0.6,
-        "rmse": 0.75,
-        "r2_oos": 0.5184,
-        "directional_accuracy_pct": 58.6
+        "mae": 0.56,
+        "rmse": 0.71,
+        "r2_oos": 0.6654,
+        "directional_accuracy_pct": 62.1
       },
       "forecast_6mo": {
-        "point": 11.34,
+        "point": 12.02,
         "ci_90": [
-          7.24,
-          16.11
+          7.92,
+          16.76
         ],
         "ci_50": [
-          10.0,
-          13.23
+          10.67,
+          14.07
         ]
       }
     },
@@ -54,14 +54,14 @@
       "walk_forward": {
         "test_days": 63,
         "mae": 0.58,
-        "rmse": 0.72,
-        "r2_oos": 0.9157,
-        "directional_accuracy_pct": 44.4
+        "rmse": 0.71,
+        "r2_oos": 0.9077,
+        "directional_accuracy_pct": 46.0
       }
     }
   },
   "fundamentals_snapshot": {
-    "price_to_sales": 10.9699,
+    "price_to_sales": 11.4653,
     "revenue_growth": 0.581,
     "gross_margin": 0.5549,
     "operating_margin": -0.2271

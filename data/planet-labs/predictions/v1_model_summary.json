@@ -3,18 +3,18 @@
   "company": "Planet Labs PBC",
   "version": "v1 \u2014 baseline (linear + polynomial)",
   "grade": "C+",
-  "current_price": 11.4,
-  "run_date": "2026-11-23 17:01:52 UTC",
-  "training_days": 1403,
+  "current_price": 11.92,
+  "run_date": "2026-11-30 18:00:00 UTC",
+  "training_days": 1407,
   "models": {
     "linear_regression": {
-      "r2_train": 0.2334,
-      "mae_train": 5.88,
+      "r2_train": 0.2326,
+      "mae_train": 5.87,
       "grade": "Poor \u2014 barely explains any price movement"
     },
     "polynomial_deg3": {
-      "r2_train": 0.6396,
-      "mae_train": 3.07,
+      "r2_train": 0.6267,
+      "mae_train": 3.14,
       "grade": "Overfits \u2014 high training R\u00b2 but unreliable forecasts"
     }
   },
